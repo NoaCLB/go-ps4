@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: 2026 NoaCLB
+# SPDX-License-Identifier: MIT
+# build outputs
+out/
+*.pkg
+*.elf
+*.oelf
+*.a
+*.o
+
+# misc
+*.log
+.DS_Store
+Thumbs.db

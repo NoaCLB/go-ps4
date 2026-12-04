@@ -1,0 +1,39 @@
+# NOTICE
+
+This repository contains original scripts, patches, documentation and examples,
+released under the MIT license (see [LICENSE](LICENSE)). The application icon is
+licensed separately under CC BY 4.0; see [Application icon](#application-icon).
+
+It builds on third-party projects that are **not** redistributed here:
+
+## Go (https://go.dev)
+
+The scripts in `patches/` modify the Go 1.27.x source at build time (a GOROOT
+mounted into the container). Go is distributed under the BSD 3-Clause license,
+Copyright © The Go Authors. The patches are provided as adaptations; patched Go
+source is not included in this repository.
+
+## OpenOrbis / pacbrew
+
+The PS4 toolchain (OpenOrbis) and the `xfangfang/pacbrew` Docker image are
+third-party projects. This repository contains no binaries from the SDK, Sony or
+OpenOrbis.
+
+## Application icon
+
+`assets/icon0.png` is an adaptation of the official Go gopher artwork
+(<https://go.dev/images/gophers/front.svg>), created by **Renee French** and
+licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
+Changes made for this project: the artwork was resized and placed on a white
+background to produce a 512×512 package icon. The adaptation is
+© 2026 NoaCLB; the original gopher artwork remains © Renee French and is used
+under CC BY 4.0.
+
+The gopher is the Go mascot, not the Go logo. The Go logo and word mark are
+trademarks of Google and are not used in this icon.
+
+## Trademarks
+
+"PlayStation" and "PS4" are trademarks of Sony Interactive Entertainment. This
+project is not affiliated with or endorsed by Sony.
