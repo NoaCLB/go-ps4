@@ -13,6 +13,8 @@
   <a href="https://go.dev/dl/"><img alt="Go 1.27.x" src="https://img.shields.io/badge/Go-1.27.x-00ADD8?logo=go&logoColor=white"></a>
   <img alt="Target: x86_64-pc-freebsd12-elf" src="https://img.shields.io/badge/target-x86__64--freebsd12--elf-informational">
   <img alt="Tested with GoldHEN 2.4b18.2" src="https://img.shields.io/badge/PS4-GoldHEN%202.4b18.2-lightgrey">
+  <a href="https://github.com/NoaCLB/go-ps4/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/NoaCLB/go-ps4"></a>
+  <a href="https://github.com/NoaCLB/go-ps4/releases"><img alt="Package downloads" src="https://img.shields.io/github/downloads/NoaCLB/go-ps4/latest/IV0001-GHEL00000_00-GHEL000000100000.pkg"></a>
 </p>
 
 This repository contains the compatibility patches, linker script, build pipeline
@@ -82,6 +84,9 @@ Tested configuration:
 Details: [Installation](docs/getting-started/installation.md).
 
 ## Quick start
+
+A prebuilt package is available on the [releases page](https://github.com/NoaCLB/go-ps4/releases/latest).
+The steps below build it from source.
 
 ```bash
 # 1. Get the Go source tree (creates ~/.local/go)
